@@ -1,0 +1,26 @@
+# PaGamO 題組 SKILLS 技能下載器
+
+> 搭配 Gemini 免費出題並於瀏覽器純本機轉成 PaGamO 匯入 Excel 的教師工具與技能包。
+
+- 正式網址：https://cagoooo.github.io/pagamo-gemini/
+- 作者：阿凱老師（桃園市龍潭區石門國民小學，https://cagoooo.github.io/Akai/ ）
+- Akai 站內介紹：https://cagoooo.github.io/Akai/tool/137/
+- 教學情境長文：https://cagoooo.github.io/Akai/blog/pagamo-gemini-skill-137-question-set-downloader/
+
+## 主要功能
+- 提供現成 Gemini 出題技能檔與步驟指引
+- 純瀏覽器本機轉檔，題目不上傳任何伺服器
+- 相容 PaGamO 教師後台批次匯入格式
+
+## 常見問題
+### PaGamO 題組 SKILLS 技能下載器怎麼搭配 Gemini 使用？
+下載本站提供的 Gemini 技能指令後貼到 Gemini 幫課文或教學材料出題，再把產出的題目貼回本工具，一鍵轉成 PaGamO 教師後台專用的 Excel 匯入格式。
+
+### 貼進來的題目資料會上傳到外部伺服器嗎？
+不會，轉檔作業 100% 在老師的瀏覽器本機把文字轉成 Excel，不會把題目或資料傳到任何伺服器。
+
+### 免費版 Gemini 也能照這套流程出 PaGamO 題組嗎？
+可以，不需購買額外工具，只要用一般免費 Gemini 帳號套用技能檔出題，再回到本網頁轉檔即可匯入 PaGamO。
+
+### 匯入 PaGamO 前老師還需要做什麼檢查？
+請務必逐題確認唯一正確答案、選項長度與適讀年級難度，確認無誤後再派發給全班作答。
