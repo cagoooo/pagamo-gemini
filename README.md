@@ -6,21 +6,18 @@
 
 > 2026-11-19 實測：Gemini 打開 Canvas 時不能同時使用技能，所以改成「複製題組資料 → 貼到這個網頁 → 下載」。
 
-## 🧩 Gemini 技能包下載與安裝
+## ✨ Gemini 技能一鍵加入與使用（免下載、免上傳）
 
-👉 圖文安裝教學：https://cagoooo.github.io/pagamo-gemini/skill.html
+👉 **一鍵加入我的 Gemini 技能**：https://gemini.google.com/customize/skills/d/13No5p6IcUo7m-9SW-Bw-U5rS6SoT0Z9b?usp=sharing  
+👉 使用教學頁：https://cagoooo.github.io/pagamo-gemini/skill.html
 
-- **下載技能檔**：[`skill/pagamo-reading-set/SKILL.md`](skill/pagamo-reading-set/SKILL.md)（只要這一個檔案，不用解壓縮）；資料夾版：[`pagamo-reading-set.zip`](skill/pagamo-reading-set.zip)。也可以到 [Releases](https://github.com/cagoooo/pagamo-gemini/releases) 下載。
-- **安裝（約 2 分鐘，只要做一次）**：
-  1. 用學校帳號開啟 [Gemini 技能頁](https://gemini.google.com/customize/skills)。
-  2. 右上角「建立 ▾」→「上傳」。
-  3. 按「檔案」，選 `SKILL.md`（不要選資料夾，資料夾裡的其他檔案會被一起塞進技能）。
-  4. 出現「上傳其他檔案（選用）」時什麼都不加，直接按「上傳」。
-  5. 「已安裝」出現 `pagamo-reading-set` 就完成。
-- **使用**：開新對話（不要開 Canvas）→ 輸入框打 `@pag` 選技能 → 貼文章送出 → Gemini 問題數時直接回覆 5／8／10（或 A／B／C；也可以第一則就寫題數）→ 複製最後的 `json` 題組資料 → 貼到[題組下載器](https://cagoooo.github.io/pagamo-gemini/)下載 Excel → PaGamO 批量上傳選「題組」。
-- **更新**：技能右邊「⋯」→「取代技能」選新的 `SKILL.md` → 按「上傳」。⚠️ 取代後技能會跑到「全部」區（變成未安裝），要再按「⋯」→「安裝」，重新整理確認回到「已安裝」。（2026-11-20 實測）
-
-> 2026-11-20 在教育版 Gemini 實測：上傳對話框接受 PDF、CSV、PY、TXT、MD 檔或資料夾（不接受 zip），單獨上傳 `SKILL.md` 可以正確讀到技能名稱。
+- **一鍵加入（約 10 秒，免下載 ZIP／檔案、免手動上傳）**：
+  1. 點上方一鍵分享連結自動跳轉至 Google Gemini（確認右上角是你要用的學校或個人 Google 帳號）。
+  2. 在分享頁按「加入／複製到我的技能」，立刻變成你自己的專屬出題技能。
+  3. 確認 `pagamo-reading-set` 出現在「已安裝」區即可開始使用。
+- **使用**：開新對話（不要開 Canvas）→ 輸入框打 `@pag` 選 `pagamo-reading-set` → 貼文章或照片送出 → Gemini 問題數時直接回覆 5／8／10（或 A／B／C；也可以第一則就寫題數）→ 複製最後的 `json` 題組資料 → 貼到[題組下載器](https://cagoooo.github.io/pagamo-gemini/)下載 Excel → PaGamO 批量上傳選「題組」。
+- **更新**：刪除舊版 `pagamo-reading-set` 後，重新點擊同一條分享連結加入最新版即可。
+- **原始碼備份**：技能原文保留在 [`skill/pagamo-reading-set/SKILL.md`](skill/pagamo-reading-set/SKILL.md) 供檢視或網域受限時手動建立備案使用。
 
 ## 程式庫（也可以在其他網頁使用）
 

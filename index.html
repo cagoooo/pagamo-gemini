@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PaGamO 題組下載器</title>
-<meta name="description" content="把 Gemini 產生的閱讀題組資料貼上，一鍵下載可直接上傳 PaGamO「題組」批量上傳的 Excel，下載後自動打開 PaGamO 上傳頁。資料只在瀏覽器裡轉檔，不會外傳。">
-<meta name="build-version" content="1.8.3">
+<meta name="description" content="點分享連結一鍵加入 Gemini 閱讀出題技能（免下載、免上傳、免申請金鑰），把 Gemini 產生的題組資料貼上，一鍵下載可直接上傳 PaGamO「題組」批量上傳的 Excel。資料只在瀏覽器裡轉檔，不會外傳。">
+<meta name="build-version" content="1.9.0">
 <meta name="theme-color" content="#1e1b4b">
-<link rel="icon" href="favicon.ico?v=1.8.3" sizes="32x32">
-<link rel="icon" type="image/svg+xml" href="favicon.svg?v=1.8.3">
-<link rel="apple-touch-icon" href="apple-touch-icon.png?v=1.8.3">
-<link rel="manifest" href="manifest.webmanifest?v=1.8.3">
+<link rel="icon" href="favicon.ico?v=1.9.0" sizes="32x32">
+<link rel="icon" type="image/svg+xml" href="favicon.svg?v=1.9.0">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=1.9.0">
+<link rel="manifest" href="manifest.webmanifest?v=1.9.0">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="題組下載器">
@@ -19,18 +19,18 @@
 <meta property="og:site_name" content="PaGamO 題組下載器">
 <meta property="og:locale" content="zh_TW">
 <meta property="og:url" content="https://cagoooo.github.io/pagamo-gemini/">
-<meta property="og:title" content="PaGamO 題組下載器｜Gemini 出題，一鍵下載題組 Excel">
-<meta property="og:description" content="把 Gemini 產生的閱讀題組資料貼上，一鍵下載可直接上傳 PaGamO「題組」批量上傳的 Excel，下載後自動打開 PaGamO 上傳頁。資料只在瀏覽器裡轉檔，不會外傳。">
-<meta property="og:image" content="https://cagoooo.github.io/pagamo-gemini/og-image.jpg?v=1.8.3">
-<meta property="og:image:secure_url" content="https://cagoooo.github.io/pagamo-gemini/og-image.jpg?v=1.8.3">
+<meta property="og:title" content="PaGamO 題組下載器｜Gemini 一鍵技能出題，快速下載題組 Excel">
+<meta property="og:description" content="點分享連結一鍵加入 Gemini 技能（免下載、免上傳），把 Gemini 產生的閱讀題組資料貼上，一鍵下載可直接上傳 PaGamO 的 Excel。資料只在瀏覽器裡轉檔，不會外傳。">
+<meta property="og:image" content="https://cagoooo.github.io/pagamo-gemini/og-image.jpg?v=1.9.0">
+<meta property="og:image:secure_url" content="https://cagoooo.github.io/pagamo-gemini/og-image.jpg?v=1.9.0">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="PaGamO 題組下載器：Gemini 出題、貼上資料、下載 Excel、上傳 PaGamO">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="PaGamO 題組下載器｜Gemini 出題，一鍵下載題組 Excel">
-<meta name="twitter:description" content="把 Gemini 產生的閱讀題組資料貼上，一鍵下載可直接上傳 PaGamO「題組」批量上傳的 Excel，下載後自動打開 PaGamO 上傳頁。資料只在瀏覽器裡轉檔，不會外傳。">
-<meta name="twitter:image" content="https://cagoooo.github.io/pagamo-gemini/og-image.jpg?v=1.8.3">
+<meta name="twitter:title" content="PaGamO 題組下載器｜Gemini 一鍵技能出題，快速下載題組 Excel">
+<meta name="twitter:description" content="點分享連結一鍵加入 Gemini 技能（免下載、免上傳），把 Gemini 產生的閱讀題組資料貼上，一鍵下載可直接上傳 PaGamO 的 Excel。">
+<meta name="twitter:image" content="https://cagoooo.github.io/pagamo-gemini/og-image.jpg?v=1.9.0">
 <meta name="twitter:image:alt" content="PaGamO 題組下載器：Gemini 出題、貼上資料、下載 Excel、上傳 PaGamO">
 <style>
   :root{--bg:#f4f7fb;--card:#fff;--ink:#1f2937;--muted:#475569;--brand:#2563eb;--brand2:#7c3aed;--line:#e2e8f0;--ok:#15803d;--err:#b91c1c;
@@ -52,22 +52,32 @@
   .start-card::after{content:"";position:absolute;inset:-40% -10% auto auto;width:280px;height:280px;border-radius:50%;background:rgba(255,255,255,.08);pointer-events:none}
   .start-badge{font-weight:900;font-size:var(--fs-sm);letter-spacing:.08em;background:#fbbf24;color:#1e1b4b;border-radius:12px;padding:10px 12px;line-height:1.1;text-align:center;box-shadow:0 4px 0 rgba(0,0,0,.18)}
   .start-text h2{margin:0 0 4px;font-size:var(--fs-lg);color:#fff}
-  .start-text p{margin:0;color:rgba(255,255,255,.9);font-size:var(--fs-sm)}
+  .start-text p{margin:0;color:rgba(255,255,255,.92);font-size:var(--fs-sm)}
   .start-steps{display:flex;flex-wrap:wrap;gap:8px 10px;margin:10px 0 0;padding:0;list-style:none;counter-reset:st}
   .start-steps li{counter-increment:st;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:4px 12px 4px 6px;font-size:var(--fs-sm)}
   .start-steps li::before{content:counter(st);display:inline-flex;align-items:center;justify-content:center;width:1.4em;height:1.4em;margin-right:6px;border-radius:50%;background:#fff;color:#4c1d95;font-weight:900;font-size:.85em}
-  .start-btn{position:relative;z-index:1;display:inline-flex;align-items:center;gap:8px;white-space:nowrap;text-decoration:none;font-weight:900;font-size:var(--fs-md);
+  .start-actions{position:relative;z-index:1;display:flex;flex-direction:column;gap:8px;align-items:stretch}
+  .start-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;white-space:nowrap;text-decoration:none;font-weight:900;font-size:var(--fs-md);
     color:#1e1b4b;background:#fbbf24;border-radius:14px;padding:14px 22px;min-height:52px;box-shadow:0 6px 0 #b45309,0 10px 24px -6px rgba(0,0,0,.4);transition:transform .15s,box-shadow .15s;animation:startPulse 2.4s ease-in-out infinite}
   .start-btn:hover{transform:translateY(-2px);box-shadow:0 8px 0 #b45309,0 14px 28px -6px rgba(0,0,0,.45)}
   .start-btn:active{transform:translateY(3px);box-shadow:0 3px 0 #b45309}
   .start-btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+  .start-sub-row{display:flex;gap:8px;flex-wrap:wrap}
+  .start-sub{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:6px;white-space:nowrap;text-decoration:none;font-weight:700;font-size:var(--fs-xs);
+    color:#fff;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);border-radius:10px;padding:8px 12px;min-height:40px;cursor:pointer;font-family:inherit;transition:background .15s}
+  .start-sub:hover{background:rgba(255,255,255,.26)}
+  .start-sub:focus-visible{outline:3px solid #fbbf24;outline-offset:2px}
   @keyframes startPulse{0%,100%{filter:none}50%{filter:brightness(1.12)}}
+  .start-tip{grid-column:1/-1;margin:0;padding:10px 14px;border-radius:12px;background:rgba(15,23,42,.35);border:1px solid rgba(255,255,255,.28);font-size:var(--fs-sm);color:#fff}
   .start-done{grid-column:1/-1;margin:0;font-size:var(--fs-sm);color:rgba(255,255,255,.92)}
   .start-card.seen{grid-template-columns:auto 1fr auto;padding:12px 18px;box-shadow:none;background:linear-gradient(120deg,rgba(37,99,235,.92),rgba(124,58,237,.92))}
   .start-card.seen .start-text p,.start-card.seen .start-steps{display:none}
   .start-card.seen .start-text h2{font-size:var(--fs-md)}
+  .start-card.seen .start-actions{flex-direction:row;align-items:center;flex-wrap:wrap}
   .start-card.seen .start-btn{animation:none;padding:10px 16px;min-height:44px;font-size:var(--fs-sm)}
-  @media (max-width:860px){.start-card{grid-template-columns:1fr}.start-badge{justify-self:start}.start-btn{justify-content:center;white-space:normal}}
+  .start-card.seen .start-sub-row{flex-wrap:nowrap}
+  .start-card.seen .start-sub{min-height:44px;padding:8px 14px;font-size:var(--fs-sm)}
+  @media (max-width:860px){.start-card,.start-card.seen{grid-template-columns:1fr}.start-badge{justify-self:start}.start-btn{justify-content:center;padding:14px 16px}.start-card.seen .start-actions{flex-direction:column;align-items:stretch}}
   @media (prefers-reduced-motion:reduce){.start-btn{animation:none;transition:none}}
   .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(16px,2vw,28px);align-items:start}
   @media (max-width:860px){.grid{grid-template-columns:1fr}}
@@ -127,25 +137,32 @@
   @media (max-width:860px){textarea{min-height:240px}#preview{max-height:none}}
 </style>
   <link rel="alternate" hreflang="zh-TW" href="https://cagoooo.github.io/pagamo-gemini/">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "@id": "https://cagoooo.github.io/pagamo-gemini/#app", "name": "PaGamO 題組 SKILLS 技能下載器｜Gemini 出題一鍵轉 PaGamO Excel｜阿凱老師", "description": "免費免登入的 PaGamO 出題轉換工具與 Gemini 技能包，讓老師用 Gemini 幫課文產出四選一與閱讀素養題後，純本機瀏覽器一鍵轉成 PaGamO 匯入 Excel 檔。", "url": "https://cagoooo.github.io/pagamo-gemini/", "image": "https://cagoooo.github.io/pagamo-gemini/og-image.jpg", "inLanguage": "zh-Hant-TW", "isAccessibleForFree": true, "author": {"@type": "Person", "name": "阿凱老師", "url": "https://cagoooo.github.io/Akai/", "affiliation": {"@type": "EducationalOrganization", "name": "桃園市龍潭區石門國民小學", "alternateName": "Shih Men Elementary School", "url": "https://www.smes.tyc.edu.tw/"}}, "audience": {"@type": "EducationalAudience", "educationalRole": "teacher"}, "applicationCategory": "EducationalApplication", "operatingSystem": "Web", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "TWD"}, "codeRepository": "https://github.com/cagoooo/pagamo-gemini", "subjectOf": [{"@type": "Article", "url": "https://cagoooo.github.io/Akai/blog/pagamo-gemini-skill-137-question-set-downloader/"}, {"@type": "WebPage", "url": "https://cagoooo.github.io/Akai/tool/137/"}]}, {"@type": "FAQPage", "@id": "https://cagoooo.github.io/pagamo-gemini/#faq", "mainEntity": [{"@type": "Question", "name": "PaGamO 題組 SKILLS 技能下載器怎麼搭配 Gemini 使用？", "acceptedAnswer": {"@type": "Answer", "text": "下載本站提供的 Gemini 技能指令後貼到 Gemini 幫課文或教學材料出題，再把產出的題目貼回本工具，一鍵轉成 PaGamO 教師後台專用的 Excel 匯入格式。"}}, {"@type": "Question", "name": "貼進來的題目資料會上傳到外部伺服器嗎？", "acceptedAnswer": {"@type": "Answer", "text": "不會，轉檔作業 100% 在老師的瀏覽器本機把文字轉成 Excel，不會把題目或資料傳到任何伺服器。"}}, {"@type": "Question", "name": "免費版 Gemini 也能照這套流程出 PaGamO 題組嗎？", "acceptedAnswer": {"@type": "Answer", "text": "可以，不需購買額外工具，只要用一般免費 Gemini 帳號套用技能檔出題，再回到本網頁轉檔即可匯入 PaGamO。"}}, {"@type": "Question", "name": "匯入 PaGamO 前老師還需要做什麼檢查？", "acceptedAnswer": {"@type": "Answer", "text": "請務必逐題確認唯一正確答案、選項長度與適讀年級難度，確認無誤後再派發給全班作答。"}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "阿凱老師教育科技創新專區", "item": "https://cagoooo.github.io/Akai/"}, {"@type": "ListItem", "position": 2, "name": "PaGamO 題組 SKILLS 技能下載器｜Gemini 出題一鍵轉 PaGamO Excel｜阿凱老師", "item": "https://cagoooo.github.io/pagamo-gemini/"}]}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "@id": "https://cagoooo.github.io/pagamo-gemini/#app", "name": "PaGamO 題組 SKILLS 技能下載器｜Gemini 一鍵技能出題轉 PaGamO Excel｜阿凱老師", "description": "免費免登入的 PaGamO 出題轉換工具與一鍵加入 Gemini 技能，點分享連結即可將閱讀出題技能直接存成老師自己的技能（免下載、免上傳、免申請金鑰），再於純本機瀏覽器一鍵轉成 PaGamO 匯入 Excel 檔。", "url": "https://cagoooo.github.io/pagamo-gemini/", "image": "https://cagoooo.github.io/pagamo-gemini/og-image.jpg", "inLanguage": "zh-Hant-TW", "isAccessibleForFree": true, "author": {"@type": "Person", "name": "阿凱老師", "url": "https://cagoooo.github.io/Akai/", "affiliation": {"@type": "EducationalOrganization", "name": "桃園市龍潭區石門國民小學", "alternateName": "Shih Men Elementary School", "url": "https://www.smes.tyc.edu.tw/"}}, "audience": {"@type": "EducationalAudience", "educationalRole": "teacher"}, "applicationCategory": "EducationalApplication", "operatingSystem": "Web", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "TWD"}, "codeRepository": "https://github.com/cagoooo/pagamo-gemini", "subjectOf": [{"@type": "Article", "url": "https://cagoooo.github.io/Akai/blog/pagamo-gemini-skill-137-question-set-downloader/"}, {"@type": "WebPage", "url": "https://cagoooo.github.io/Akai/tool/137/"}]}, {"@type": "FAQPage", "@id": "https://cagoooo.github.io/pagamo-gemini/#faq", "mainEntity": [{"@type": "Question", "name": "PaGamO 題組 SKILLS 技能下載器怎麼搭配 Gemini 使用？", "acceptedAnswer": {"@type": "Answer", "text": "點本站提供的一鍵分享連結即可自動跳轉至 Gemini，直接將「PaGamO 閱讀題組」技能加入成為老師自己的技能（免下載檔案、免手動上傳），幫課文出題後把產出的題組資料貼回本工具，一鍵轉成 PaGamO 教師後台專用的 Excel 匯入格式。"}}, {"@type": "Question", "name": "貼進來的題目資料會上傳到外部伺服器嗎？", "acceptedAnswer": {"@type": "Answer", "text": "不會，轉檔作業 100% 在老師的瀏覽器本機把文字轉成 Excel，不會把題目或資料傳到任何伺服器。"}}, {"@type": "Question", "name": "免費版 Gemini 也能照這套流程出 PaGamO 題組嗎？", "acceptedAnswer": {"@type": "Answer", "text": "可以，不需購買額外工具也不用申請 API 金鑰，只要用免費的個人或學校 Google 帳號點分享連結一鍵加入技能即可出題，再回到本網頁轉檔匯入 PaGamO。"}}, {"@type": "Question", "name": "匯入 PaGamO 前老師還需要做什麼檢查？", "acceptedAnswer": {"@type": "Answer", "text": "請務必逐題確認唯一正確答案、選項長度與適讀年級難度，確認無誤後再派發給全班作答。"}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "阿凱老師教育科技創新專區", "item": "https://cagoooo.github.io/Akai/"}, {"@type": "ListItem", "position": 2, "name": "PaGamO 題組 SKILLS 技能下載器｜Gemini 一鍵技能出題轉 PaGamO Excel｜阿凱老師", "item": "https://cagoooo.github.io/pagamo-gemini/"}]}]}</script>
 </head>
 <body>
 <main>
-  <h1><img class="h1-icon" src="favicon.svg?v=1.8.3" alt="" width="44" height="44">PaGamO 題組下載器</h1>
+  <h1><img class="h1-icon" src="favicon.svg?v=1.9.0" alt="" width="44" height="44">PaGamO 題組下載器</h1>
   <p class="lead">把 Gemini（pagamo-reading-set 技能）給你的「題組資料」貼進來，按一下就下載可以直接上傳 PaGamO 的題組 Excel。</p>
   <section class="start-card" id="startCard" aria-labelledby="startTitle">
     <div class="start-badge" aria-hidden="true">STEP 0</div>
     <div class="start-text">
-      <h2 id="startTitle">🧩 第一次使用？先把 Gemini 技能裝好</h2>
-      <p>題組資料是 Gemini 的「pagamo-reading-set」技能產生的。只要裝一次，約 2 分鐘：</p>
+      <h2 id="startTitle">✨ 第一次使用？10 秒一鍵加入 Gemini 技能</h2>
+      <p>不用下載 ZIP 或技能檔、也不用自己上傳！點分享連結自動跳轉到 Gemini，立刻變成老師自己的出題技能：</p>
       <ol class="start-steps">
-        <li><b>下載</b>技能檔 SKILL.md</li>
-        <li><b>上傳</b>到 Gemini 技能頁</li>
+        <li><b>點分享連結</b>自動跳轉 Gemini</li>
+        <li><b>一鍵加入／複製</b>成自己的技能</li>
         <li><b>@pag</b> 選技能、貼文章出題</li>
       </ol>
     </div>
-    <a class="start-btn" href="skill.html">下載技能檔＋看安裝教學 <span aria-hidden="true">→</span></a>
-    <p class="start-done" id="startDone" hidden>✅ 已經裝好了？直接從下面 ① 貼上題組資料就好。</p>
+    <div class="start-actions">
+      <a class="start-btn" id="joinSkillBtn" href="https://gemini.google.com/customize/skills/d/13No5p6IcUo7m-9SW-Bw-U5rS6SoT0Z9b?usp=sharing" target="_blank" rel="noopener noreferrer">🚀 一鍵加入 Gemini 技能 <span aria-hidden="true">↗</span></a>
+      <div class="start-sub-row">
+        <button class="start-sub" id="copySkillBtn" type="button">📋 複製分享連結</button>
+        <a class="start-sub" id="guideLink" href="skill.html">📖 看使用步驟</a>
+      </div>
+    </div>
+    <p class="start-tip" id="startTip" role="status" aria-live="polite" hidden></p>
+    <p class="start-done" id="startDone" hidden>✅ 已經加入技能了？直接從下面 ① 貼上題組資料就好。</p>
   </section>
   <div class="grid">
     <section class="panel">
@@ -173,11 +190,11 @@
 </main>
 
 
-<section id="pagamo-gemini-faq" aria-labelledby="pagamo-gemini-faq-title" style="max-width:960px;margin:24px auto;padding:20px 24px;border-radius:16px;background:#ffffff;border:1px solid #cbd5e1;color:#1e293b;font-family:system-ui,'Microsoft JhengHei',sans-serif;"><h2 id="pagamo-gemini-faq-title" style="margin:0 0 10px;font-size:18px;font-weight:800;color:#1e293b;">💬 PaGamO 題組技能與轉檔常見問題</h2><details open style="padding:10px 0;border-top:1px solid #cbd5e1;"><summary style="cursor:pointer;font-weight:700;font-size:15px;color:#1e293b;">PaGamO 題組 SKILLS 技能下載器怎麼搭配 Gemini 使用？</summary><p style="margin:6px 0 0;color:#475569;font-size:14px;line-height:1.7;">下載本站提供的 Gemini 技能指令後貼到 Gemini 幫課文或教學材料出題，再把產出的題目貼回本工具，一鍵轉成 PaGamO 教師後台專用的 Excel 匯入格式。</p></details><details open style="padding:10px 0;border-top:1px solid #cbd5e1;"><summary style="cursor:pointer;font-weight:700;font-size:15px;color:#1e293b;">貼進來的題目資料會上傳到外部伺服器嗎？</summary><p style="margin:6px 0 0;color:#475569;font-size:14px;line-height:1.7;">不會，轉檔作業 100% 在老師的瀏覽器本機把文字轉成 Excel，不會把題目或資料傳到任何伺服器。</p></details><details open style="padding:10px 0;border-top:1px solid #cbd5e1;"><summary style="cursor:pointer;font-weight:700;font-size:15px;color:#1e293b;">免費版 Gemini 也能照這套流程出 PaGamO 題組嗎？</summary><p style="margin:6px 0 0;color:#475569;font-size:14px;line-height:1.7;">可以，不需購買額外工具，只要用一般免費 Gemini 帳號套用技能檔出題，再回到本網頁轉檔即可匯入 PaGamO。</p></details><details open style="padding:10px 0;border-top:1px solid #cbd5e1;"><summary style="cursor:pointer;font-weight:700;font-size:15px;color:#1e293b;">匯入 PaGamO 前老師還需要做什麼檢查？</summary><p style="margin:6px 0 0;color:#475569;font-size:14px;line-height:1.7;">請務必逐題確認唯一正確答案、選項長度與適讀年級難度，確認無誤後再派發給全班作答。</p></details><p style="margin:12px 0 0;font-size:13px;color:#475569;">延伸資源：<a href="https://cagoooo.github.io/Akai/tool/137/" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;">#137 工具介紹頁</a> · <a href="https://cagoooo.github.io/Akai/blog/pagamo-gemini-skill-137-question-set-downloader/" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;">完整教學文章</a> · <a href="https://cagoooo.github.io/Akai/" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;">阿凱老師教育科技創新專區</a></p></section>
+<section id="pagamo-gemini-faq" aria-labelledby="pagamo-gemini-faq-title" style="max-width:960px;margin:24px auto;padding:20px 24px;border-radius:16px;background:#ffffff;border:1px solid #cbd5e1;color:#1e293b;font-family:system-ui,'Microsoft JhengHei',sans-serif;"><h2 id="pagamo-gemini-faq-title" style="margin:0 0 10px;font-size:18px;font-weight:800;color:#1e293b;">💬 PaGamO 題組技能與轉檔常見問題</h2><details open style="padding:10px 0;border-top:1px solid #cbd5e1;"><summary style="cursor:pointer;font-weight:700;font-size:15px;color:#1e293b;">PaGamO 題組 SKILLS 技能下載器怎麼搭配 Gemini 使用？</summary><p style="margin:6px 0 0;color:#475569;font-size:14px;line-height:1.7;">點本站提供的一鍵分享連結即可自動跳轉至 Gemini，直接將「PaGamO 閱讀題組」技能加入成為老師自己的技能（免下載檔案、免手動上傳），幫課文出題後把產出的題組資料貼回本工具，一鍵轉成 PaGamO 教師後台專用的 Excel 匯入格式。</p></details><details open style="padding:10px 0;border-top:1px solid #cbd5e1;"><summary style="cursor:pointer;font-weight:700;font-size:15px;color:#1e293b;">貼進來的題目資料會上傳到外部伺服器嗎？</summary><p style="margin:6px 0 0;color:#475569;font-size:14px;line-height:1.7;">不會，轉檔作業 100% 在老師的瀏覽器本機把文字轉成 Excel，不會把題目或資料傳到任何伺服器。</p></details><details open style="padding:10px 0;border-top:1px solid #cbd5e1;"><summary style="cursor:pointer;font-weight:700;font-size:15px;color:#1e293b;">免費版 Gemini 也能照這套流程出 PaGamO 題組嗎？</summary><p style="margin:6px 0 0;color:#475569;font-size:14px;line-height:1.7;">可以，不需購買額外工具也不用申請 API 金鑰，只要用免費的個人或學校 Google 帳號點分享連結一鍵加入技能即可出題，再回到本網頁轉檔匯入 PaGamO。</p></details><details open style="padding:10px 0;border-top:1px solid #cbd5e1;"><summary style="cursor:pointer;font-weight:700;font-size:15px;color:#1e293b;">匯入 PaGamO 前老師還需要做什麼檢查？</summary><p style="margin:6px 0 0;color:#475569;font-size:14px;line-height:1.7;">請務必逐題確認唯一正確答案、選項長度與適讀年級難度，確認無誤後再派發給全班作答。</p></details><p style="margin:12px 0 0;font-size:13px;color:#475569;">延伸資源：<a href="https://cagoooo.github.io/Akai/tool/137/" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;">#137 工具介紹頁</a> · <a href="https://cagoooo.github.io/Akai/blog/pagamo-gemini-skill-137-question-set-downloader/" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;">完整教學文章</a> · <a href="https://cagoooo.github.io/Akai/" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;">阿凱老師教育科技創新專區</a></p></section>
 
 <footer class="site-footer">
   <div class="footer-inner">
-    <div class="footer-brand"><img class="logo" src="favicon.svg?v=1.8.3" alt="" width="48" height="48">
+    <div class="footer-brand"><img class="logo" src="favicon.svg?v=1.9.0" alt="" width="48" height="48">
       <div><strong>PaGamO 題組下載器</strong><span><span class="nw">Gemini 出題、這裡轉檔，</span><span class="nw">PaGamO 一次上傳</span></span></div></div>
     <ul class="footer-points">
       <li><span class="i">🔒</span><div><strong>資料不外傳</strong><small>題目只在你的瀏覽器裡轉成 Excel，不會送到任何伺服器</small></div></li>
@@ -185,7 +202,8 @@
       <li><span class="i">✅</span><div><strong>已實測</strong><small>產生的檔案已在 PaGamO 批量上傳驗證通過</small></div></li>
     </ul>
     <nav class="footer-links" aria-label="快速連結">
-      <a class="footer-link" href="skill.html">🧩 安裝 Gemini 技能</a>
+      <a class="footer-link" href="https://gemini.google.com/customize/skills/d/13No5p6IcUo7m-9SW-Bw-U5rS6SoT0Z9b?usp=sharing" target="_blank" rel="noopener noreferrer">✨ 一鍵加入 Gemini 技能</a>
+      <a class="footer-link" href="skill.html">📖 技能使用教學</a>
       <a class="footer-link" href="https://www.pagamo.org/api/teacher_console/questions/add_questions/batch" target="_blank" rel="noopener noreferrer">📤 PaGamO 批量上傳頁</a>
       <a class="footer-link" href="https://cagoooo.github.io/Akai/" target="_blank" rel="noopener noreferrer">🧰 更多免費教學工具</a>
     </nav>
@@ -193,25 +211,49 @@
   <div class="footer-bottom">
     <p class="site-credit"><span class="credit-main">Made with <span aria-label="愛心">❤️</span> by
       <a href="https://cagoooo.github.io/Akai/" target="_blank" rel="noopener noreferrer">阿凱老師</a></span><span class="footer-school"><span class="footer-dot" aria-hidden="true">・</span>桃園市龍潭區石門國民小學</span></p>
-    <span class="version-tag" id="ver">v1.8.3</span>
+    <span class="version-tag" id="ver">v1.9.0</span>
   </div>
 </footer>
 
-<script src="pagamo.js?v=1.8.3"></script>
+<script src="pagamo.js?v=1.9.0"></script>
 <script>
 (function () {
+  var SKILL_SHARE_URL = 'https://gemini.google.com/customize/skills/d/13No5p6IcUo7m-9SW-Bw-U5rS6SoT0Z9b?usp=sharing';
   var input = document.getElementById('input'), msg = document.getElementById('msg'),
-      preview = document.getElementById('preview'), dl = document.getElementById('dl');
+      preview = document.getElementById('preview'), dl = document.getElementById('dl'),
+      joinBtn = document.getElementById('joinSkillBtn'), copyBtn = document.getElementById('copySkillBtn'),
+      guideLink = document.getElementById('guideLink'), startTip = document.getElementById('startTip');
   try {
     if (localStorage.getItem('pgm-skill-guide-seen') === '1') {
       document.getElementById('startCard').classList.add('seen');
       document.getElementById('startDone').hidden = false;
-      document.querySelector('#startTitle').textContent = '🧩 還沒裝 Gemini 技能？';
-      document.querySelector('.start-btn').firstChild.textContent = '下載技能檔＋安裝教學 ';
+      document.querySelector('#startTitle').textContent = '✨ 還沒把技能加到 Gemini？';
+      joinBtn.firstChild.textContent = '🚀 一鍵加入 Gemini 技能 ';
     }
   } catch (e) {}
-  document.querySelector('.start-btn').addEventListener('click', function () {
+  joinBtn.addEventListener('click', function () {
     try { localStorage.setItem('pgm-skill-guide-seen', '1'); } catch (e) {}
+    startTip.hidden = false;
+    startTip.textContent = '🚀 已為您開啟 Gemini 技能分享頁！請確認右上角是您要使用的 Google 帳號，點「加入／複製到我的技能」就完成了（開新對話打 @pag 即可出題）。';
+  });
+  guideLink.addEventListener('click', function () {
+    try { localStorage.setItem('pgm-skill-guide-seen', '1'); } catch (e) {}
+  });
+  copyBtn.addEventListener('click', function () {
+    if (!navigator.clipboard || !navigator.clipboard.writeText) {
+      startTip.hidden = false;
+      startTip.textContent = '這個瀏覽器無法自動複製，請直接點「✨ 一鍵加入我的 Gemini 技能」開啟。';
+      return;
+    }
+    navigator.clipboard.writeText(SKILL_SHARE_URL).then(function () {
+      copyBtn.textContent = '✅ 已複製連結';
+      startTip.hidden = false;
+      startTip.textContent = '✅ 已複製 Gemini 技能分享連結！可貼到學校帳號的瀏覽器開啟，或直接轉傳給同事老師一鍵加入。';
+      setTimeout(function () { copyBtn.textContent = '📋 複製分享連結'; }, 2500);
+    }, function () {
+      startTip.hidden = false;
+      startTip.textContent = '沒有複製成功，請直接點「✨ 一鍵加入我的 Gemini 技能」開啟。';
+    });
   });
 
   var data = null, ready = null;
@@ -314,6 +356,6 @@
   };
 })();
 </script>
-<script src="sw-register.js?v=1.8.3"></script>
+<script src="sw-register.js?v=1.9.0"></script>
 </body>
 </html>
